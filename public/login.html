@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BookReserve | Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">📚 BookReserve</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="books.html">Books</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+
+    <!-- LOGIN SECTION -->
+    <section class="auth-section">
+
+        <div class="auth-container">
+
+            <h1>🔐 Welcome Back!</h1>
+
+            <p class="section-description">
+                Login to your BookReserve account.
+            </p>
+
+            <form id="loginForm">
+
+                <!-- ACCOUNT TYPE -->
+                <div>
+                    <label for="loginRole">Login As</label>
+
+                    <select id="loginRole" required>
+                        <option value="USER">👤 User</option>
+                        <option value="ADMIN">🛡️ Admin</option>
+                    </select>
+                </div>
+
+                <!-- EMAIL -->
+                <div>
+                    <label for="loginEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+
+                <!-- PASSWORD -->
+                <div>
+                    <label for="loginPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <!-- LOGIN BUTTON -->
+                <button type="submit" class="button">
+                    🔐 Login
+                </button>
+
+            </form>
+
+            <!-- LOGIN MESSAGE -->
+            <p
+                id="loginMessage"
+                style="text-align:center; margin-top:15px;"
+            ></p>
+
+            <!-- REGISTER LINK -->
+            <div class="auth-footer">
+
+                <p>Don't have an account?</p>
+
+                <a href="register.html" class="button">
+                    ✨ Create New Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Online Book Inventory & Reservation System</p>
+
+        <p>
+            Built using HTML, CSS, JavaScript, Node.js, Express and MySQL
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

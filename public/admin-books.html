@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookReserve | Manage Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">📚 BookReserve</div>
+    <nav>
+        <a href="admin.html">← Admin Dashboard</a>
+        <a href="index.html">Home</a>
+    </nav>
+</header>
+
+<section>
+    <h1 style="text-align:center;">📚 Manage Books</h1>
+    <p class="section-description">
+        Add, edit and delete books in your library inventory.
+    </p>
+
+    <div class="auth-container" style="max-width:650px;">
+        <h2>➕ Add New Book</h2>
+
+        <form id="addBookForm">
+            <div>
+                <label for="bookTitle">Book Title</label>
+                <input type="text" id="bookTitle"
+                       placeholder="Enter book title" required>
+            </div>
+
+            <div>
+                <label for="bookAuthor">Author</label>
+                <input type="text" id="bookAuthor"
+                       placeholder="Enter author name" required>
+            </div>
+
+            <div>
+                <label for="bookCategory">Category</label>
+                <input type="text" id="bookCategory"
+                       placeholder="Enter category" required>
+            </div>
+
+            <div>
+                <label for="bookQuantity">Quantity</label>
+                <input type="number" id="bookQuantity"
+                       placeholder="Enter quantity" min="1" required>
+            </div>
+
+            <button type="submit" class="button">➕ Add Book</button>
+            <p id="addBookMessage" style="text-align:center;"></p>
+        </form>
+    </div>
+</section>
+
+<section id="adminBooksSection">
+    <h2>📖 Book Inventory</h2>
+    <p class="section-description">
+        View and manage the books stored in the database.
+    </p>
+
+    <div id="adminBooksContainer" class="book-container">
+        <p>Loading books...</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Online Book Inventory & Reservation System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
